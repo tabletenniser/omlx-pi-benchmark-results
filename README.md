@@ -1,12 +1,12 @@
 # Pi CLI + oMLX: local model benchmark results
 
-**Ten models × ten daily tasks × 3 trials = 300 scored observations.** Public, compact results repository. No credentials or model weights. Earlier benchmark results are included as compressed downloads.
+**13 models × ten daily tasks × 3 trials = 390 scored observations.** Public, compact results repository. No credentials or model weights. Earlier benchmark results are included as compressed downloads.
 
-All benchmarks were run locally on an **Apple M1 Max machine with 64 GB of RAM (unified memory)**. macOS 26.6.2, Pi 1.4.0, GWS 0.22.5. Collected October 26–27, 2026 (America/Los_Angeles). All models/questions ran sequentially.
+All benchmarks were run locally on an **Apple M1 Max machine with 64 GB of RAM (unified memory)**. Original 10 models: macOS 26.6.2, Pi 1.4.0, GWS 0.22.5 (October 26–27, 2026). Added 3 models (Muse Glimmer 1.5, Qwen4 oQ4e, Qwen4 oQ6e): Pi 1.10.0, GWS 0.22.5 (December 26, 2026, America/Los_Angeles). All models/questions ran sequentially.
 
 ## Model summary
 
-Both tables are sorted by **combined score across all 3 trials, out of 30**, highest first. Ties use Trial #3 score descending, then collection order. Trial #1 retains the original six questions plus four additions. Subsequent trials are fresh runs of all ten. Scores require all task checks and normal completion within **600 seconds / 12 model requests**. Score links open each trial’s failures.
+Both tables are sorted by **combined score across all 3 trials, out of 30**, highest first. Ties use Trial #3 score descending, then collection order. For the original 10 models, Trial #1 retains the original six questions plus four additions and Trials #2–#3 are fresh runs of all ten; for the December 2026 3-model cohort, all three trials are fresh runs of all ten. Scores require all task checks and normal completion within **600 seconds / 12 model requests**. Score links open each trial’s failures.
 
 **All 3 trials total E2E** sums all 30 case runtimes per model. Each trial’s **total E2E** sums its ten cases. Both include failures and repairs and exclude model load/warmup/grading. Rates are weighted native engine measurements: input excludes cached tokens; output includes thinking.
 
@@ -33,6 +33,23 @@ Both tables are sorted by **combined score across all 3 trials, out of 30**, hig
 </tr>
 </thead>
 <tbody>
+<tr>
+<td nowrap><a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md">Muse Glimmer 1.5</a></td>
+<td nowrap align="right">29/30</td>
+<td nowrap align="right">90:44</td>
+<td nowrap align="right"><a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#trial-1-failures">10/10</a></td>
+<td nowrap align="right">28:50</td>
+<td nowrap align="right">88.16</td>
+<td nowrap align="right">23.32</td>
+<td nowrap align="right"><a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#trial-2-failures">9/10</a></td>
+<td nowrap align="right">30:57</td>
+<td nowrap align="right">77.00</td>
+<td nowrap align="right">20.70</td>
+<td nowrap align="right"><a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#trial-3-failures">10/10</a></td>
+<td nowrap align="right">30:56</td>
+<td nowrap align="right">80.67</td>
+<td nowrap align="right">22.47</td>
+</tr>
 <tr>
 <td nowrap><a href="cases/qwen3-8-27b-oq4e-mtp.md">Qwen3.8 Jundot</a></td>
 <td nowrap align="right">25/30</td>
@@ -66,6 +83,40 @@ Both tables are sorted by **combined score across all 3 trials, out of 30**, hig
 <td nowrap align="right">61:51</td>
 <td nowrap align="right">52.42</td>
 <td nowrap align="right">11.45</td>
+</tr>
+<tr>
+<td nowrap><a href="cases/qwen4-35b-a3b-oq6e-mtp.md">Qwen4 oQ6e</a></td>
+<td nowrap align="right">23/30</td>
+<td nowrap align="right">44:29</td>
+<td nowrap align="right"><a href="cases/qwen4-35b-a3b-oq6e-mtp.md#trial-1-failures">7/10</a></td>
+<td nowrap align="right">17:33</td>
+<td nowrap align="right">284.89</td>
+<td nowrap align="right">41.19</td>
+<td nowrap align="right"><a href="cases/qwen4-35b-a3b-oq6e-mtp.md#trial-2-failures">7/10</a></td>
+<td nowrap align="right">14:48</td>
+<td nowrap align="right">285.37</td>
+<td nowrap align="right">40.34</td>
+<td nowrap align="right"><a href="cases/qwen4-35b-a3b-oq6e-mtp.md#trial-3-failures">9/10</a></td>
+<td nowrap align="right">12:08</td>
+<td nowrap align="right">369.74</td>
+<td nowrap align="right">52.68</td>
+</tr>
+<tr>
+<td nowrap><a href="cases/qwen4-35b-a3b-oq4e-mtp.md">Qwen4 oQ4e</a></td>
+<td nowrap align="right">22/30</td>
+<td nowrap align="right">36:17</td>
+<td nowrap align="right"><a href="cases/qwen4-35b-a3b-oq4e-mtp.md#trial-1-failures">6/10</a></td>
+<td nowrap align="right">11:10</td>
+<td nowrap align="right">378.12</td>
+<td nowrap align="right">53.09</td>
+<td nowrap align="right"><a href="cases/qwen4-35b-a3b-oq4e-mtp.md#trial-2-failures">9/10</a></td>
+<td nowrap align="right">13:03</td>
+<td nowrap align="right">337.64</td>
+<td nowrap align="right">47.92</td>
+<td nowrap align="right"><a href="cases/qwen4-35b-a3b-oq4e-mtp.md#trial-3-failures">7/10</a></td>
+<td nowrap align="right">12:04</td>
+<td nowrap align="right">399.17</td>
+<td nowrap align="right">56.07</td>
 </tr>
 <tr>
 <td nowrap><a href="cases/qwen3-8-27b-4bit.md">Qwen3.8 stock</a></td>
@@ -230,6 +281,19 @@ Each cell shows all 3 trials separately: **correctness /2 · E2E seconds**. **2/
 </thead>
 <tbody>
 <tr>
+<td nowrap><a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md">Muse Glimmer 1.5</a></td>
+<td nowrap>T1: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q01-trial-1">2/2 · 146.71s</a><br>T2: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q01-trial-2">2/2 · 113.22s</a><br>T3: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q01-trial-3">2/2 · 107.17s</a></td>
+<td nowrap>T1: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q02-trial-1">2/2 · 113.42s</a><br>T2: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q02-trial-2">2/2 · 186.04s</a><br>T3: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q02-trial-3">2/2 · 128.38s</a></td>
+<td nowrap>T1: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q03-trial-1">2/2 · 93.10s</a><br>T2: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q03-trial-2">2/2 · 86.87s</a><br>T3: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q03-trial-3">2/2 · 84.96s</a></td>
+<td nowrap>T1: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q04-trial-1">2/2 · 215.18s</a><br>T2: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q04-trial-2">2/2 · 206.20s</a><br>T3: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q04-trial-3">2/2 · 201.15s</a></td>
+<td nowrap>T1: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q05-trial-1">2/2 · 89.85s</a><br>T2: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q05-trial-2">2/2 · 111.20s</a><br>T3: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q05-trial-3">2/2 · 107.16s</a></td>
+<td nowrap>T1: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q06-trial-1">2/2 · 123.45s</a><br>T2: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q06-trial-2">2/2 · 123.34s</a><br>T3: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q06-trial-3">2/2 · 140.28s</a></td>
+<td nowrap>T1: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q07-trial-1">2/2 · 187.33s</a><br>T2: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q07-trial-2">2/2 · 212.41s</a><br>T3: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q07-trial-3">2/2 · 208.90s</a></td>
+<td nowrap>T1: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q08-trial-1">2/2 · 290.63s</a><br>T2: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q08-trial-2">0/2 · 194.32s</a><br>T3: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q08-trial-3">2/2 · 374.12s</a></td>
+<td nowrap>T1: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q09-trial-1">2/2 · 174.09s</a><br>T2: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q09-trial-2">2/2 · 326.01s</a><br>T3: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q09-trial-3">2/2 · 209.28s</a></td>
+<td nowrap>T1: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q10-trial-1">2/2 · 296.70s</a><br>T2: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q10-trial-2">2/2 · 297.67s</a><br>T3: <a href="cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md#q10-trial-3">2/2 · 294.39s</a></td>
+</tr>
+<tr>
 <td nowrap><a href="cases/qwen3-8-27b-oq4e-mtp.md">Qwen3.8 Jundot</a></td>
 <td nowrap>T1: <a href="cases/qwen3-8-27b-oq4e-mtp.md#q01-trial-1">2/2 · 94.95s</a><br>T2: <a href="cases/qwen3-8-27b-oq4e-mtp.md#q01-trial-2">2/2 · 155.32s</a><br>T3: <a href="cases/qwen3-8-27b-oq4e-mtp.md#q01-trial-3">2/2 · 161.34s</a></td>
 <td nowrap>T1: <a href="cases/qwen3-8-27b-oq4e-mtp.md#q02-trial-1">2/2 · 196.07s</a><br>T2: <a href="cases/qwen3-8-27b-oq4e-mtp.md#q02-trial-2">2/2 · 159.58s</a><br>T3: <a href="cases/qwen3-8-27b-oq4e-mtp.md#q02-trial-3">2/2 · 142.25s</a></td>
@@ -254,6 +318,32 @@ Each cell shows all 3 trials separately: **correctness /2 · E2E seconds**. **2/
 <td nowrap>T1: <a href="cases/qwen3-8-27b-mtplx-optimized-speed.md#q08-trial-1">2/2 · 452.28s</a><br>T2: <a href="cases/qwen3-8-27b-mtplx-optimized-speed.md#q08-trial-2">2/2 · 569.28s</a><br>T3: <a href="cases/qwen3-8-27b-mtplx-optimized-speed.md#q08-trial-3">2/2 · 581.16s</a></td>
 <td nowrap>T1: <a href="cases/qwen3-8-27b-mtplx-optimized-speed.md#q09-trial-1">2/2 · 419.22s</a><br>T2: <a href="cases/qwen3-8-27b-mtplx-optimized-speed.md#q09-trial-2">2/2 ⚠ · 600.32s</a><br>T3: <a href="cases/qwen3-8-27b-mtplx-optimized-speed.md#q09-trial-3">1/2 · 564.07s</a></td>
 <td nowrap>T1: <a href="cases/qwen3-8-27b-mtplx-optimized-speed.md#q10-trial-1">2/2 · 439.96s</a><br>T2: <a href="cases/qwen3-8-27b-mtplx-optimized-speed.md#q10-trial-2">1/2 · 600.46s</a><br>T3: <a href="cases/qwen3-8-27b-mtplx-optimized-speed.md#q10-trial-3">2/2 · 496.86s</a></td>
+</tr>
+<tr>
+<td nowrap><a href="cases/qwen4-35b-a3b-oq6e-mtp.md">Qwen4 oQ6e</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q01-trial-1">2/2 · 65.77s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q01-trial-2">2/2 · 41.53s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q01-trial-3">2/2 · 50.88s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q02-trial-1">2/2 · 134.59s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q02-trial-2">2/2 · 51.48s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q02-trial-3">2/2 · 25.35s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q03-trial-1">2/2 · 45.51s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q03-trial-2">2/2 · 54.63s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q03-trial-3">2/2 · 28.36s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q04-trial-1">1/2 · 90.31s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q04-trial-2">2/2 · 90.08s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q04-trial-3">2/2 · 75.02s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q05-trial-1">2/2 · 38.43s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q05-trial-2">2/2 · 34.44s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q05-trial-3">2/2 · 39.63s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q06-trial-1">2/2 · 47.49s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q06-trial-2">2/2 · 44.46s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q06-trial-3">2/2 · 50.74s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q07-trial-1">1/2 · 149.87s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q07-trial-2">1/2 · 61.92s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q07-trial-3">1/2 · 114.63s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q08-trial-1">1/2 · 225.02s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q08-trial-2">0/2 · 156.03s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q08-trial-3">2/2 · 103.62s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q09-trial-1">2/2 · 133.71s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q09-trial-2">1/2 · 207.75s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q09-trial-3">2/2 · 119.66s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q10-trial-1">2/2 · 122.74s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q10-trial-2">2/2 · 145.74s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq6e-mtp.md#q10-trial-3">2/2 · 120.08s</a></td>
+</tr>
+<tr>
+<td nowrap><a href="cases/qwen4-35b-a3b-oq4e-mtp.md">Qwen4 oQ4e</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q01-trial-1">2/2 · 24.37s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q01-trial-2">2/2 · 32.33s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q01-trial-3">2/2 · 33.44s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q02-trial-1">2/2 · 42.47s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q02-trial-2">2/2 · 44.58s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q02-trial-3">2/2 · 43.43s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q03-trial-1">2/2 · 25.28s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q03-trial-2">2/2 · 32.36s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q03-trial-3">2/2 · 26.36s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q04-trial-1">1/2 · 68.87s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q04-trial-2">2/2 · 83.93s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q04-trial-3">1/2 · 65.69s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q05-trial-1">2/2 · 32.45s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q05-trial-2">2/2 · 28.36s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q05-trial-3">2/2 · 56.59s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q06-trial-1">2/2 · 38.45s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q06-trial-2">2/2 · 71.84s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q06-trial-3">2/2 · 89.27s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q07-trial-1">1/2 · 84.11s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q07-trial-2">2/2 · 73.74s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q07-trial-3">1/2 · 54.71s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q08-trial-1">1/2 · 162.71s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q08-trial-2">2/2 ⚠ · 146.46s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q08-trial-3">2/2 · 131.68s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q09-trial-1">1/2 · 83.80s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q09-trial-2">2/2 · 148.44s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q09-trial-3">1/2 · 105.41s</a></td>
+<td nowrap>T1: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q10-trial-1">2/2 · 107.35s</a><br>T2: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q10-trial-2">2/2 · 121.20s</a><br>T3: <a href="cases/qwen4-35b-a3b-oq4e-mtp.md#q10-trial-3">2/2 · 117.26s</a></td>
 </tr>
 <tr>
 <td nowrap><a href="cases/qwen3-8-27b-4bit.md">Qwen3.8 stock</a></td>
@@ -362,18 +452,20 @@ Each cell shows all 3 trials separately: **correctness /2 · E2E seconds**. **2/
 </tbody>
 </table>
 
-[All 300 per-question results CSV](results/per-question.csv) · [Exact questions and CLI guides](docs/questions.md)
+[All 390 per-question results CSV](results/per-question.csv) · [Exact questions and CLI guides](docs/questions.md)
 
 ## Interpretation
 
-- Between Trials #1 and #2, full-pass outcomes matched on **72/100** pairs; those results are **not fully reproducible** at the per-question completion level.
-- Thirty expected references changed (file inventory, duplicates, Drive storage). Among 70 pairs with unchanged expected answers, **24 full-pass outcomes flipped**. Matching expected answers does not prove identical source/context inputs.
-- In Trials #1 and #2, all three Qwen3.8 variants repeated **6/6 full passes** on the original six questions. Jundot verified **9/10** in both, but two correct Trial #2 artifacts hit completion limits, reducing its full score from **9 to 7**.
+- In the December 2026 3-model addition (Pi 1.10.0), **Muse Glimmer 1.5** scored **29/30** (10/10, 9/10, 10/10) in **90:44** total E2E—the highest score in the suite and faster than all three Qwen3.8 27B dense variants. **Qwen4 oQ6e** (**23/30**, 44:29) and **Qwen4 oQ4e** (**22/30**, 36:17) outperformed all earlier MoE models while running at 285–399 input and 40–56 output tok/s.
+- Between Trials #1 and #2 of the original 10 models, full-pass outcomes matched on **72/100** pairs; those results are **not fully reproducible** at the per-question completion level.
+- Thirty expected references changed (file inventory, duplicates, Drive storage) between original Trials #1 and #2. Among 70 pairs with unchanged expected answers, **24 full-pass outcomes flipped**. Matching expected answers does not prove identical source/context inputs.
+- In original Trials #1 and #2, all three Qwen3.8 variants repeated **6/6 full passes** on the original six questions. Jundot verified **9/10** in both, but two correct Trial #2 artifacts hit completion limits, reducing its full score from **9 to 7**.
 - Several mathematically optimal backup plans failed the candidate inventory/metadata requirements. See case explanations before interpreting these as optimization failures.
-- These are small repeated samples. Existing model-specific MTP/engine/cache settings and shared laptop workload limit generalization.
+- These are small repeated samples. Existing model-specific MTP/DFlash2/engine/cache settings, Pi version difference between cohorts (1.4.0 vs 1.10.0), and shared laptop workload limit generalization.
 
 ## Data and documentation
 
+- [December 2026 3-model addition, audit, and notes](docs/dec2026-3models.md)
 - [Trial #3 collection, audit, and comparison](docs/trial-3.md)
 - [Data layout, raw-data commands, and the size limit](docs/data.md)
 - [Methodology, scoring, timing, safety controls, and corrections](docs/methodology.md)
@@ -382,7 +474,7 @@ Each cell shows all 3 trials separately: **correctness /2 · E2E seconds**. **2/
 - [Environment](metadata/environment.json), [completion audit](metadata/completion-audit.json), [reproducibility summary](metadata/reproducibility-summary.json)
 - [Credential review and artifact hashes](metadata/publication.json)
 
-The owner authorized public release of filenames and logs. Scored records retain local filenames and account/home-related answer metadata. Credentials and credential stores are excluded. Full duplicated tool/provider transcripts, scratch directories, runtime caches, source media, and model weights are omitted to keep this new repository below **3,000,000 bytes including local Git history**. Original scored result records remain available as lossless gzip downloads.
+The owner authorized public release of filenames and logs. Scored records retain local filenames and account/home-related answer metadata. Credentials and credential stores are excluded. Full duplicated tool/provider transcripts, scratch directories, runtime caches, source media, and model weights are omitted to keep this repository compact. Original scored result records remain available as lossless gzip downloads.
 
 ## Regenerate or validate offline
 
