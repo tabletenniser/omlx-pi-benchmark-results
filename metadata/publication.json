@@ -3,8 +3,8 @@
   "visibility": "public",
   "maximum_repository_bytes_including_git": 3000000,
   "credential_review": {
-    "payloads_scanned_before_compression": 94,
-    "placeholder_or_environment_references": 6,
+    "payloads_scanned_before_compression": 89,
+    "placeholder_or_environment_references": 5,
     "redactions": [],
     "credential_stores_included": false,
     "scope": "Exact current oMLX/process credentials; provider tokens, PEM keys, URL passwords, bearer tokens and credential literal fields. Every final gzip/tar payload was expanded before scanning."
@@ -341,73 +341,73 @@
     },
     {
       "path": "README.md",
-      "bytes": 52890,
-      "sha256": "c8572663ecbb9a498fac06431949f879ce6241caf95ca6d48212c55eebd8f1b4"
+      "bytes": 68066,
+      "sha256": "ce6908de6bc8a9c91ced8848cd658043297a7a3b328d04f89724fadcae16adfd"
     },
     {
       "path": "cases/gemma-4-31b-it-mlx-4bit.md",
-      "bytes": 27044,
-      "sha256": "92933ef6e39bc631095e04a218dad2b522b4ac6e25ea928b5b0fc8af974fa00d"
+      "bytes": 32467,
+      "sha256": "72df9313fe7f24c1eda6ad0880c4519ac54d56cc0bf00849ce7639a9958a1132"
     },
     {
       "path": "cases/muse-glimmer-1-5-30b-qad-int4-mlx-4bit.md",
-      "bytes": 20270,
-      "sha256": "a4ec06f862d35acb7a3de4a310b46ee287041cd733eb18ffd8830d1c2f33a9b1"
+      "bytes": 24744,
+      "sha256": "8d4d84bcbe5d9f2d242353ee18e6783c8c41c4adc1c949fc544c0dceb578abe1"
     },
     {
       "path": "cases/muse-glimmer-30b-4bit.md",
-      "bytes": 28705,
-      "sha256": "10de68450b92e64bd65600f3bfcd94e67486468f8011bd63b6f72b6fe94d0b75"
+      "bytes": 34295,
+      "sha256": "9d30404c147f2de2c119fe14d4972555ad19153a4970e1b3c7ef18b42bb5dbd8"
     },
     {
       "path": "cases/ornith-1-5-35b-a3b-mlx-6bit.md",
-      "bytes": 23152,
-      "sha256": "59890af444d2e2abc78a11a82378ae518fe674d81c843b4ec5e67b590273ab6f"
+      "bytes": 28284,
+      "sha256": "17caa462c9588d6de15cb82c3e5ccf531891733e97a0425ffa57ce1e8c6f9aa5"
     },
     {
       "path": "cases/ornith-1-5-35b-a3b-oq6-gs128-mtp-vision.md",
-      "bytes": 21774,
-      "sha256": "521fcca1f198dd57e722152d2bd9bf845b095ad7b088d4b24e1f914445e24816"
+      "bytes": 26773,
+      "sha256": "4410a555ebca19f0affb5f0e7bf97d49fa752b40bf0bae38d3217613cf7f7b88"
     },
     {
       "path": "cases/ornith-1-5-35b-a3b-vision-mtplx-4bit.md",
-      "bytes": 21529,
-      "sha256": "ed13267c5065514711f4e2c5b8620da4db094800dd6f602b36aa0fbed5c8c18e"
+      "bytes": 26404,
+      "sha256": "cc4c5f8c81b7dadab821b64491116ff038b1874ca76d4254a5c2bf36a43e3efe"
     },
     {
       "path": "cases/qwen3-6-35b-a3b-nvfp4.md",
-      "bytes": 24669,
-      "sha256": "2d51526fa7e563abd302a6b071118ddd17ab800edae3723292e9ef003f8d23db"
+      "bytes": 30017,
+      "sha256": "c4496489fce26adaa291c4047b75139434a7e557e68118890705f63210e4b96a"
     },
     {
       "path": "cases/qwen3-6-35b-a3b-ud-mlx-4bit.md",
-      "bytes": 21981,
-      "sha256": "be775126feeb269a1ca47b19d6275f828bdc140cdf3ceee19f6392983e603901"
+      "bytes": 26891,
+      "sha256": "2ff8a1602dd4d9726ed6421005f8e85b091f5c75fa0729c4edb95bac203b1d96"
     },
     {
       "path": "cases/qwen3-8-27b-4bit.md",
-      "bytes": 20484,
-      "sha256": "99c5cfd5f396656b3d2ee85e633c74343de3f3d038115b2c29e04bc96ec5e740"
+      "bytes": 25339,
+      "sha256": "691612892bd65155d736eb2af170b04cd0eee14ddf8013de437f08c342d1a0f1"
     },
     {
       "path": "cases/qwen3-8-27b-mtplx-optimized-speed.md",
-      "bytes": 19800,
-      "sha256": "c285b96acd43d024297ff4ed854e977b5f32d61b9e069be95ea645e0bdd0e940"
+      "bytes": 24525,
+      "sha256": "e5107ac01d2e1e39a608aab8cb3b056498f61cbb3b9b5060470544057d940638"
     },
     {
       "path": "cases/qwen3-8-27b-oq4e-mtp.md",
-      "bytes": 18409,
-      "sha256": "b4c84cb28d1bf21f7eb14b648fb430913a5f538571a274618af95be08318135d"
+      "bytes": 23085,
+      "sha256": "22169a0bd07141c78f90d1a3077901e1a6946de114dd087b5e2565046edb86f9"
     },
     {
       "path": "cases/qwen4-35b-a3b-oq4e-mtp.md",
-      "bytes": 20959,
-      "sha256": "0b010f7525d6e4b9e97019f08382cd45dab14fc6343f6bed982826e71856192c"
+      "bytes": 25716,
+      "sha256": "39a3b4182395da56953a4f29ef1e8124a2aed94c19cf34319f97946dabe53f51"
     },
     {
       "path": "cases/qwen4-35b-a3b-oq6e-mtp.md",
-      "bytes": 20938,
-      "sha256": "ddfd0e8cf951e7917981a12f4209b072bbe9390f6169f32ffdc95efe4e146cdd"
+      "bytes": 25656,
+      "sha256": "c87912e273a9b8752d5883c60d8926c08dd9b996f1aa49a34e56cc8f36747aa1"
     },
     {
       "path": "code/benchmark-harness.tar.gz",
@@ -511,8 +511,8 @@
     },
     {
       "path": "docs/data.md",
-      "bytes": 4966,
-      "sha256": "4b34e94133e7f5961eebc8c41e9924f9643331ef77d0138cc245c04e5fc9844f"
+      "bytes": 5261,
+      "sha256": "59d8b64454cf463a79c5b684074d889c1657b945146c5612daa2213dc57174e7"
     },
     {
       "path": "docs/dec2026-3models.md",
@@ -650,24 +650,29 @@
       "sha256": "9ff32fee99247a853929b18cf4a23ff8acb580d8f6dc6593a96ade02ea0bfdc9"
     },
     {
+      "path": "metadata/ttft-metrics.json.gz",
+      "bytes": 14520,
+      "sha256": "95aa898f8950fbe17552fb64e18eeb86e330baa20511205cd3b5675a1a70a488"
+    },
+    {
       "path": "results/all-suites-summary.csv",
       "bytes": 8002,
       "sha256": "6f70178a4c2a9bbee7e14ef958dcb23d54b4c95c6ff58bf5c0d160fb5702b69b"
     },
     {
       "path": "results/per-question.csv",
-      "bytes": 85141,
-      "sha256": "a4b08527ed0840b6188251548b3ec1cda0cad11132016d53b05cf19b10dd86ae"
+      "bytes": 107881,
+      "sha256": "37984f685615b3701193eeac52f8f4a3ced788fe0833bf8faf578a97543e42fe"
     },
     {
       "path": "results/summary.csv",
-      "bytes": 5563,
-      "sha256": "c22199f4eefe2e0d7b37a81e1e1d6273d4ecaf27dd9a491e7df38c8c17398a84"
+      "bytes": 9610,
+      "sha256": "87725622cb57dd9af6096563d6ad3e92b74f222f4d2fbe01ef54f42225a461c8"
     },
     {
       "path": "scripts/report.py",
-      "bytes": 23730,
-      "sha256": "95ee8391d1fa713f233a39653b03795789823f42ecf5a2eb4045f4bd06a7e678"
+      "bytes": 36438,
+      "sha256": "ef8cbce5d26bd2e37ec789f6737a807a8e559f3270d062f4e4d8f1f991b055ee"
     }
   ],
   "excluded": [
@@ -678,7 +683,7 @@
     "old Git history"
   ],
   "model_runs_during_publication": 0,
-  "updated_at": "2026-12-27T03:59:26.869917+00:00",
+  "updated_at": "2026-12-27T04:20:50.410835+00:00",
   "trial_3": {
     "fresh_scored_cases": 100,
     "prior_observations_unchanged": true,

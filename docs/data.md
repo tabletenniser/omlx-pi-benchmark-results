@@ -4,14 +4,14 @@
 
 | Path | Contents |
 |---|---|
-| [Summary CSV](../results/summary.csv) | Thirteen models (10 Oct 2026 + 3 Dec 2026); combined /30 score and total E2E across three trials, plus separate trial scores, total/mean E2E, tokens/evaluation seconds and weighted rates |
-| [Per-question CSV](../results/per-question.csv) | 390 observations: /2 correctness, original full/verified flags, E2E, rates, check counts, errors and case/raw links |
+| [Summary CSV](../results/summary.csv) | Thirteen models (10 Oct 2026 + 3 Dec 2026); combined /30 quality & verified scores, total & mean E2E latency, mean TTFT per request & 1st-turn TTFT, overall & per-trial weighted input/output tok/s, and average tokens read, uncached, generated, thinking, and requests per task |
+| [Per-question CSV](../results/per-question.csv) | 390 observations: /2 correctness, original full/verified flags, E2E, mean & 1st-turn TTFT, rates, tokens read/uncached/generated/thinking, model requests, check counts, errors, and question/case/raw links |
 | [All-suites summary](../results/all-suites-summary.csv) | Combined historical and daily model summaries |
 | [Daily data](../data/daily) | Five lossless gzip JSONL files: original6 (60), added4 (40), repeat10 (100), third10 (100), dec2026-3models (90) |
 | [Historical data](history.md) | Original earlier suites and the normalized ten-model matrix; some overlap |
-| [Case pages](../cases) | Thirteen model pages covering all 130 model/question cases across three trials with failure explanations |
+| [Case pages](../cases) | Thirteen model pages covering all 130 model/question cases across three trials with pass/fail explanations, TTFT & token counts, and direct links to each question prompt |
 | [Exact questions](questions.md) | Ten prompts, CLI guides and exact calendar/scheduling windows |
-| [Metadata](../metadata) | Environment, original settings/summary, notes, audits, hashes and credential review |
+| [Metadata](../metadata) | Environment, per-case/per-request TTFT (`ttft-metrics.json.gz`), original settings/summary, notes, audits, hashes and credential review |
 | [Harness source](../code/benchmark-harness.tar.gz?raw=1) | Trusted experimental runner/grader source archive |
 
 Each raw JSONL row retains its original fields, including full `checks` with details, `answer`, `expected`, original absolute `directory`, model IDs, request/tool counters, token/evaluation times and recorded errors. The files are compressed, not reduced to success/failure summaries. Trial #1 combines original6 and added4; Trial #2 uses repeat10; Trial #3 uses third10. Trial #3 is new inference requested by the owner. Earlier observations are unchanged; report generation itself uses saved files only.
